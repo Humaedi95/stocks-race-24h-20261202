@@ -34,7 +34,7 @@ buys of a reply may only spend cash already held.
 
 ## Local grade
 
-Dev-window result (kit `grade-local`, process driver): **net PnL +$2.31**,
+Dev-window result (kit `grade-local`, process driver): **net PnL +$2.05**,
 **38 trades**, max drawdown 1.47% — above the $0 dev gate and the
 20-trade / 25%-drawdown guardrails.
 
